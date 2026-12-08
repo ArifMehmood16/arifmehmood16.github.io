@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arif Mehmood | Senior Software Engineer</title>
+    <meta name="description" content="Arif Mehmood is a senior software engineer in London working across full-stack development, backend systems and applied AI. Explore his experience, projects and CV.">
+    <link rel="canonical" href="https://arifmehmood16.github.io/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Arif Mehmood | Senior Software Engineer">
+    <meta property="og:description" content="Full-stack engineering, backend systems and applied AI across digital health, payments and public-sector reporting.">
+    <meta property="og:url" content="https://arifmehmood16.github.io/">
+    <meta name="theme-color" content="#101922">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Arif Mehmood", "jobTitle": "Senior Software Engineer", "url": "https://arifmehmood16.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}, "sameAs": ["https://www.linkedin.com/in/aarif9516/", "https://github.com/ArifMehmood16"]}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="wrap nav-row">
+        <a class="wordmark" href="#main"><img src="assets/logo-mark.png" alt="" width="30" height="30">Arif Mehmood</a>
+        <nav aria-label="Sections">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero" aria-labelledby="name">
+        <div class="intro">
+          <p class="eyebrow">London, UK · Software engineering since 2018</p>
+          <h1 id="name">Arif Mehmood</h1>
+          <p class="headline">Senior Software Engineer</p>
+          <p class="specialties">Full-stack development · Backend systems · Applied AI</p>
+          <p class="summary">At BioCare I build the software behind UniqueMe, a production health app. Before that, I ran a reporting platform on AWS at Cardiff University and led a Java service migration on FLOOSS, a consumer payments app.</p>
+          <address>
+            <a href="mailto:arif.work101@gmail.com">arif.work101@gmail.com</a>
+            <a href="tel:+447361568025">+44 7361 568025</a>
+          </address>
+          <div class="profile-links">
+            <a class="cv" href="Arif-Mehmood-CV.pdf" download>Download CV <span>PDF ↓</span></a>
+            <a href="https://github.com/ArifMehmood16">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/aarif9516/">LinkedIn ↗</a>
+          </div>
+          <p class="eligibility">Full UK right to work · No sponsorship required</p>
+        </div>
+        <aside class="highlights" aria-label="Selected engineering results">
+          <a href="#biocare"><span class="eyebrow">BioCare · Digital health</span><strong>30 → 10 min</strong><span>Mean recovery time for interrupted model jobs</span></a>
+          <a href="#cardiff"><span class="eyebrow">Cardiff University · Public sector</span><strong>10 institutions</strong><span>Live on SevRes across Wales at handover</span></a>
+          <a href="#confiz"><span class="eyebrow">Confiz · Payments</span><strong>15% lower p95</strong><span>Response time on the transaction-history API</span></a>
+        </aside>
+      </section>
+      <section id="experience" class="section">
+        <h2>Experience</h2>
+        <article class="role" id="biocare">
+          <header>
+            <p class="eyebrow">Jan 2026 – Present</p>
+            <h3>BioCare Ltd</h3>
+            <p class="muted">AI Engineer</p>
+          </header>
+          <div>
+            <h4>UniqueMe</h4>
+            <p>I built the Flutter app and Python/FastAPI backend for a production health app that people can use directly or with their practitioner. I own the React and TypeScript back office and direct colleagues’ work on it. The role is part of BioCare’s Knowledge Transfer Partnership with Aston University.</p>
+            <ul>
+              <li>Implemented the nutritionists’ scoring rules and tested them against their reference workbook. The app retrieves relevant guidance and a language model rewords it for the reader. If generation fails, the reader gets the original expert wording.</li>
+              <li>Moved Python model calls into PostgreSQL-backed jobs so another worker can resume interrupted work. Mean recovery time fell from 30 to 10 minutes, and the share of jobs that failed permanently fell from 3% to 1%.</li>
+              <li>Built a separate search tool that BioCare’s nutrition team uses daily. It combines keyword and vector search, cites the source passages, and flags questions the evidence cannot answer.</li>
+              <li>Developed backend software in Java and Spring Boot alongside the Python work. Built Azure infrastructure with Bicep and automated container releases and rollback with GitHub Actions.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="role" id="cardiff">
+          <header>
+            <p class="eyebrow">Dec 2023 – Jan 2026</p>
+            <h3>Cardiff University</h3>
+            <p class="muted">Software Engineer</p>
+          </header>
+          <div>
+            <h4>SevRes</h4>
+            <p>I designed and ran an AWS reporting platform that replaced emailed spreadsheets for student mental-health service reporting. SevRes was live at 10 Welsh institutions, including universities and further education colleges, when I handed it over.</p>
+            <ul>
+              <li>Built Lambda APIs behind API Gateway. Files landed in S3, DynamoDB tracked processing, and background Lambda functions checked submissions. Staff could correct records and remove duplicates before the data entered Elasticsearch.</li>
+              <li>Used Cognito groups to control access to each institution’s workspace and APIs. Staff signed into a React app on Amplify to see embedded Kibana dashboards for their own institution and a national summary. Elasticsearch and Kibana ran on EC2.</li>
+              <li>Operated SevRes for two years and trained the colleagues who took it over. My other Cardiff work included MetaphorShare for language researchers, Trafred for transport reporting and the SecMoF security modelling tool.</li>
+            </ul>
+            <div class="references">
+              <a href="https://telyn.wales/projects/sevres">SevRes at Telyn</a>
+              <a href="https://arxiv.org/abs/2411.18260">MetaphorShare paper</a>
+              <a href="https://trafred.cardiff.ac.uk/">Trafred</a>
+              <a href="https://github.com/CardiffUniCOMSC/SecMoF">SecMoF source</a>
+            </div>
+          </div>
+        </article>
+        <article class="role" id="confiz">
+          <header>
+            <p class="eyebrow">Mar 2021 – Sep 2022</p>
+            <h3>Confiz Pvt Ltd</h3>
+            <p class="muted">Senior Software Engineer</p>
+          </header>
+          <div>
+            <h4>FLOOSS</h4>
+            <p>I built Java services for money transfers, microfinance and lender integrations on a consumer payments app. I led production support and built the React portal that support staff used to investigate issues.</p>
+            <ul>
+              <li>Led development, testing and deployment of seven Spring Cloud services split from the payments monolith. Teams could release changes to telecom integrations, identity verification and login independently.</li>
+              <li>Reduced p95 latency on the transaction-history API by 15% by tuning queries, indexing PostgreSQL and caching results in Redis. If the cache was unavailable, the API fell back to the database.</li>
+              <li>Worked through cross-service logs with development, QA and support to diagnose incidents. Typical resolution time fell from three or four days to within 24 hours.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="role" id="afiniti">
+          <header>
+            <p class="eyebrow">Apr 2020 – Mar 2021</p>
+            <h3>Afiniti</h3>
+            <p class="muted">Software Engineer (SDET)</p>
+          </header>
+          <div>
+            <h4>Contact-centre software</h4>
+            <p>I wrote Python and JavaScript test automation for software that pairs callers with contact-centre agents. I generated synthetic data to cover edge cases and automated release checks with the QA and data teams.</p>
+          </div>
+        </article>
+        <article class="role" id="uworx">
+          <header>
+            <p class="eyebrow">Jun 2019 – Apr 2020</p>
+            <h3>UWorx Services</h3>
+            <p class="muted">Software Engineer</p>
+          </header>
+          <div>
+            <h4>Flooid retail platform</h4>
+            <p>I built Java and Spring features for tills, inventory, loyalty and promotions on Flooid’s subscription retail platform. I maintained the shared product and client-specific branches, added mobile checkout features and fixed live defects for retail clients including Waitrose and Marston’s.</p>
+          </div>
+        </article>
+        <article class="role" id="grid">
+          <header>
+            <p class="eyebrow">Sep 2018 – Jun 2019</p>
+            <h3>Grid Systems / Global Rescue LLC</h3>
+            <p class="muted">Associate Software Engineer</p>
+          </header>
+          <div>
+            <h4>Membership and emergency response</h4>
+            <p>I built Java EE and Hibernate features and integrated web services for a live emergency-response platform. I also wrote and tuned the MySQL queries behind the operations team’s daily reports.</p>
+          </div>
+        </article>
+      </section>
+      <section id="projects" class="section">
+        <h2>Personal projects</h2>
+        <div class="projects">
+        <article class="project">
+          <img class="project-preview" src="assets/stockflow.webp" alt="StockFlow showing a cache stampede on an inventory service diagram." width="960" height="540" loading="lazy">
+          <div class="project-body">
+            <p class="eyebrow">Live simulation</p>
+            <h3>StockFlow</h3>
+            <p class="muted">Start with one inventory database, trigger a bottleneck, then try caching, replicas or sharding. The simulator shows what each change fixes and which failure can follow.</p>
+            <p class="stack">JavaScript · Deterministic simulation</p>
+            <div class="references">
+              <a href="https://arifmehmood16.github.io/stockflow/" aria-label="Try StockFlow">Try demo ↗</a>
+              <a href="https://github.com/ArifMehmood16/stockflow" aria-label="View source for StockFlow">View source ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <img class="project-preview" src="assets/rag-lab.webp" alt="The lab tracing source documents through a knowledge index to a model." width="960" height="600" loading="lazy">
+          <div class="project-body">
+            <p class="eyebrow">Live interactive lab</p>
+            <h3>RAG Engineering Lab</h3>
+            <p class="muted">Follow a question from retrieval to citation checking. You can change what gets retrieved and see how it affects the answer. The browser runs the ranking logic and simulates the model responses.</p>
+            <p class="stack">TypeScript · React · Three.js</p>
+            <div class="references">
+              <a href="https://rag-engineering-lab.lovable.app/" aria-label="Try RAG Engineering Lab">Try demo ↗</a>
+              <a href="https://github.com/ArifMehmood16/rag-engineering-lab" aria-label="View source for RAG Engineering Lab">View source ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-body">
+            <p class="eyebrow">Local app in development</p>
+            <h3>Codebase Intelligence Assistant</h3>
+            <p class="muted">Ask a question about a repository and inspect the files cited in the answer. I built an evaluation runner to check retrieval, citations and what happens when the repository has no answer.</p>
+            <p class="stack">Python · FastAPI · pgvector · Ollama</p>
+            <div class="references">
+              <a href="https://github.com/ArifMehmood16/codebase-intelligence-assistant" aria-label="View source for Codebase Intelligence Assistant">View source ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-body">
+            <p class="eyebrow">Local app in development</p>
+            <h3>Career Intelligence Assistant</h3>
+            <p class="muted">A background worker matches job requirements to passages in a CV. The server checks each quotation against the stored evidence before calculating a score. Incomplete analysis produces no score.</p>
+            <p class="stack">Python · FastAPI · PostgreSQL · React</p>
+            <div class="references">
+              <a href="https://github.com/ArifMehmood16/career-intelligence-assistant" aria-label="View source for Career Intelligence Assistant">View source ↗</a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section id="skills" class="section">
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd>Java, Spring Boot, Spring Cloud, Python, FastAPI, PostgreSQL, Redis</dd></div>
+          <div><dt>Cloud &amp; delivery</dt><dd>AWS Lambda, S3, DynamoDB, EC2, Azure, Docker, GitHub Actions, OpenTelemetry</dd></div>
+          <div><dt>Applied AI</dt><dd>Hybrid search, pgvector, retrieval evaluation, LangGraph, MCP servers and clients</dd></div>
+          <div><dt>Full stack &amp; testing</dt><dd>React, TypeScript, Flutter, pytest, Playwright, JUnit, k6</dd></div>
+        </dl>
+      </section>
+      <section id="education" class="section">
+        <h2>Education &amp; certification</h2>
+        <ul class="education">
+          <li><strong>MSc Data Science and Analytics</strong><span>Cardiff University</span><small>Distinction · 2022–2023</small></li>
+          <li><strong>BEng Computer Engineering</strong><span>National University of Sciences and Technology (NUST)</span><small>2014–2018</small></li>
+          <li><strong>AWS Certified Cloud Practitioner</strong><span>Amazon Web Services</span></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

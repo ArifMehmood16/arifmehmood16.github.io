@@ -1,31 +1,11 @@
 # Arif Mehmood
 
-**Live website:** [https://arifmehmood16.github.io](https://arifmehmood16.github.io)
+Personal portfolio for my work as a senior software engineer across full-stack development, backend systems and applied AI.
 
-This GitHub repository is the source code. Opening the repo in the GitHub app or on github.com shows this README, not the site.
+[Visit the website](https://arifmehmood16.github.io/) · [Download my CV (PDF)](https://arifmehmood16.github.io/Arif-Mehmood-CV.pdf)
 
-## Development
+## Edit and publish
 
-Requires Node.js 22+ and npm.
+Edit `docs/index.html` for experience, projects and contact details. Styles live in `docs/style.css`. The CV is served from `docs/Arif-Mehmood-CV.pdf`.
 
-```sh
-npm i
-npm run dev
-```
-
-The app runs at [http://localhost:8080](http://localhost:8080).
-
-## Build
-
-```sh
-npm run build
-```
-
-Static files land in `dist/client` and are deployed to GitHub Pages from `main`.
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+Open `docs/index.html` in a browser, or run `python3 -m http.server --directory docs 8080` and visit [localhost:8080](http://localhost:8080). Pushing to `main` publishes the contents of `docs/` to GitHub Pages as static files.
